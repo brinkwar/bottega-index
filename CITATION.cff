@@ -7,7 +7,7 @@ authors:
     given-names: "Brinkley"
     affiliation: "Art Morph Institute"
     orcid: "https://orcid.org/0009-0009-6287-388X"
-version: "1.0.1"
+version: "1.0.2"
 date-released: 2026-12-09
 license: MIT
 repository-code: "https://github.com/brinkwar/bottega-index"
