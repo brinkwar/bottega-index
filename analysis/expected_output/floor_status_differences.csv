@@ -1,0 +1,6 @@
+unitid,name,reported_in_dataset,meets_both_conditions_on_released_counts,n_art_courses,n_art_courses_raw,description_coverage,unranked_reason
+199111,University of North Carolina Asheville,True,False,98.0,113.0,1.0,
+186876,Stockton University,True,False,95.0,100.0,0.96,
+110422,California Polytechnic State University-San Luis Obispo,True,False,82.0,82.0,1.0,
+217484,University of Rhode Island,True,False,98.0,99.0,1.0,
+110097,Biola University,False,True,142.0,142.0,1.0,"art-subject set below the 100-course floor when the floor was applied (70 courses, counted before the film ruling admitted the CNMA prefix); the released art unit has 142 courses and meets both conditions (meets_conditions_released)"

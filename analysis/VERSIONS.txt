@@ -1,0 +1,19 @@
+Versions used to test the scripts (8 December 2026)
+
+Python       3.13.18
+matplotlib   3.11.2
+numpy        2.5.3
+pandas       3.0.5
+scipy        1.18.1   (numbers_paperB.py, exact interval only; the script skips that check if scipy is absent)
+Pillow       13.0.0   (figures_paperB.py, Figure 1 only)
+
+To build the manuscript (build/build.py, build/build_docx.py):
+pandoc       3.1.3
+python-docx  1.2.0
+LibreOffice  24.2.7.2  (Word file to PDF)
+
+Tested against: dataset version 1.2.0 as built on 8 December 2026 (790 files; an earlier build of the same data, before the release date was set) and dataset version 1.1.0 (787 files), with the code repository at commit 072574a (release v1.0.0).
+
+The figures are identical to the paper's, byte for byte, under these versions. Under another matplotlib version the same figures may differ by a few pixels of text rendering.
+
+Re-run by the pipeline chat on the final 1.2.0 archive (zip SHA-256 fe69b559a123e022f65a13bd069604881e7e5cbdcdde511c05730c2da1a1856c, released 9 December 2026) with analysis/rebuild_all.py.

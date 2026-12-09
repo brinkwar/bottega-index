@@ -4,7 +4,7 @@ Code for **The Bottega Index, 2026 edition** — a census of what American art
 and design programmes teach, built by reading every course in their published
 catalogues.
 
-**Data:** [10.5281/zenodo.23573815](https://doi.org/10.5281/zenodo.23573815) — the index, per-institution
+**Data:** [10.5281/zenodo.24989914](https://doi.org/10.5281/zenodo.24989914) (version 1.2.0; all versions: 10.5281/zenodo.23573815) — the index, per-institution
 scorecards, composition, boards, the full methods package and the audit log
 (CC BY 4.0). This repository holds the code (MIT). Each GitHub release is
 archived by Zenodo under its own software DOI.
@@ -19,6 +19,7 @@ archived by Zenodo under its own software DOI.
 | `pipeline/rubric_v0.56.json` | the production rubric; renders course signature `32a672745485881f` |
 | `pipeline/patches/` | the guarded patches V35–V40, in order, each documenting what it changed and why |
 | `study/` | the reliability study: sample draw, coder-tool builder and template, κ and precision |
+| `analysis/` | scripts that rebuild the data descriptor's tables, figures and numbers from the dataset; `analysis/rebuild_all.py` runs them all and `analysis/MAP_tables_figures.csv` says which script makes what |
 
 ## Run the tests
 
@@ -72,11 +73,19 @@ Requires pandas (`pip install -r requirements.txt`).
 Built coder pages embed course descriptions and are deliberately not committed
 (`.gitignore`); only the template is public.
 
+**Seed of the round-one draw.** The round-one sample was drawn on 21 September
+2026 with seed `20260921`, given as the last argument. The default written in
+`draw_sample.py`, `20260917`, was not the seed used. The draw log that records
+the seed is in the dataset under `validation/round1/`.
+
+**Not in this repository.** The harvester module that loads a catalogue page in
+a browser where a site puts an automated check in front of it is not released.
+
 ## Citing
 
 Cite the data as: Warren, B. (2026). *The Bottega Index, 2026 edition*
-(Version 1.0.0) [Data set]. Art Morph Institute.
-https://doi.org/10.5281/zenodo.23573815 — and the code via `CITATION.cff`.
+(Version 1.2.0) [Data set]. Art Morph Institute.
+https://doi.org/10.5281/zenodo.24989914 — and the code via `CITATION.cff`.
 
 ## Licence
 

@@ -1,0 +1,6 @@
+# Python 3.9 or later. Tested with Python 3.13.18; exact versions in VERSIONS.txt.
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+scipy>=1.10     # one exact interval in numbers_paperB.py; skipped if absent
+Pillow>=10      # figures_paperB.py, Figure 1

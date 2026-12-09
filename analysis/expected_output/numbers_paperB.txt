@@ -1,0 +1,172 @@
+1. Files and joins
+  institutions in index/index.csv: computed 257 | paper 257 | OK
+  scorecard files: computed 257 | paper 257 | OK
+  composition files: computed 252 | paper 252 | OK
+  art-unit records in the provenance file: computed 84254 | paper 84254 | OK
+  distinct art-unit courses (unitid, dedupe_group): computed 76305 | paper 76305 | OK
+  distinct courses in the whole-catalog index: computed 993796 | paper 993796 | OK
+  rows of rulings applied after classification: computed 127 | paper 127 | OK
+  round-one items: computed 390 | paper 390 | OK
+  round-two rows: computed 1304 | paper 1304 | OK
+  pool-reading items: computed 294 | paper 294 | OK
+  roster rows: computed 1221 | paper 1221 | OK
+  unscored institutions: computed 51 | paper 51 | OK
+  values shared by dedupe_group and course_id: computed 0 | paper 0 | OK
+  art-unit courses flagged in the whole-catalog index: computed 76305 | paper 76305 | OK
+  art-unit courses matched to more than one whole-catalog course on unitid and code: computed 148 | paper 148 | OK
+2. Status of the target population and control
+  reported institutions: computed 231 | paper 231 | OK
+  scored and set aside: computed 26 | paper 26 | OK
+  unscored: no downloader yet: computed 26 | paper 26 | OK
+  unscored: no catalog found: computed 15 | paper 15 | OK
+  unscored: harvest got nothing: computed 8 | paper 8 | OK
+  unscored: duplicate catalogue: computed 2 | paper 2 | OK
+  control Public, scored: computed 180 | paper 180 | OK
+  control Public, not scored: computed 31 | paper 31 | OK
+  control Private not-for-profit, scored: computed 70 | paper 70 | OK
+  control Private not-for-profit, not scored: computed 18 | paper 18 | OK
+  control Private for-profit, scored: computed 7 | paper 7 | OK
+  control Private for-profit, not scored: computed 2 | paper 2 | OK
+3. Overview of the data
+  median distinct art-unit courses at the 231: computed 230.0 | paper 230.0 | OK
+  smallest and largest art unit at the 231: computed (82, 3609) | paper (82, 3609) | OK
+  art-unit records with a description: computed 80951 | paper 80951 | OK
+  median description length in characters: computed 345.0 | paper 345.0 | OK
+  descriptions over 700 characters: computed 13816 | paper 13816 | OK
+  descriptions over 900 characters: computed 7978 | paper 7978 | OK
+  reported institutions with no technology course: computed 1 | paper 1 | OK
+  reported institutions with no employment course: computed 3 | paper 3 | OK
+  reported institutions with no venture course: computed 111 | paper 111 | OK
+  reported institutions with no creative process course: computed 149 | paper 149 | OK
+  reported institutions with no audience course: computed 121 | paper 121 | OK
+  institutions with a rank on technology: computed 226 | paper 226 | OK
+  institutions with a rank on practice: computed 216 | paper 216 | OK
+  institutions with a rank on venture: computed 0 | paper 0 | OK
+  institutions with a rank on self: computed 0 | paper 0 | OK
+  institutions with a rank on audience: computed 0 | paper 0 | OK
+4. Subject categories: coders against the sealed sample file and against the dataset
+  subject-category items: computed 150 | paper 150 | OK
+  items on which the two coders agree: computed 129 | paper 129 | OK
+  items with no category in the sealed sample file: computed 27 | paper 27 | OK
+  items found in the dataset with one category: computed 150 | paper 150 | OK
+  agreed items matching the sealed file: computed 93 | paper 93 | OK
+  agreed items matching the dataset: computed 113 | paper 113 | OK
+  kappa, R2 with the sealed file: computed 0.55 | paper 0.55 | OK
+  kappa, R2 with the dataset: computed 0.7 | paper 0.7 | OK
+  kappa, R6 with the sealed file: computed 0.56 | paper 0.56 | OK
+  kappa, R6 with the dataset: computed 0.73 | paper 0.73 | OK
+5. Reporting conditions applied to the released counts
+  institutions whose status differs: computed 5 | paper 5 | OK
+  reported institutions under the released counts: computed 228 | paper 228 | OK
+  venture courses at the 231: computed 357 | paper 357 | OK
+  venture courses at the 231, from the scorecards: computed 357 | paper 357 | OK
+  venture courses at the 228, from the scorecards: computed 360 | paper 360 | OK
+    199111 University of North Carolina Asheville: reported True; distinct art-unit courses 98
+    186876 Stockton University: reported True; distinct art-unit courses 95
+    110422 California Polytechnic State University-San Luis Obispo: reported True; distinct art-unit courses 82
+    217484 University of Rhode Island: reported True; distinct art-unit courses 98
+    110097 Biola University: reported False; distinct art-unit courses 142
+6. Intervals
+  Wilson 95% interval, technology 42 of 53: (0.665, 0.88) ; employment 23 of 33: (0.527, 0.826) ; venture 326 of 357: (0.879, 0.938)
+  venture precision interval (Wilson), 326 of 357: computed (0.879, 0.938) | paper (0.879, 0.938) | OK
+  records that 3 of 200 stand for in the pool of 57,734: computed 866 | paper 866 | OK
+  exact 95% interval for 3 of 200, per cent: computed (np.float64(0.31), np.float64(4.32)) | paper (0.31, 4.32) | OK
+  the same interval in records: computed (179, 2495) | paper (179, 2495) | OK
+  a round-two pool of 57,734 records in the sealed file: computed 57734 | paper 57734 | OK
+7. Round one: Krippendorff alpha for three coders and with the excluded coder
+  round-one main items: computed 360 | paper 360 | OK
+  main items the classifier left without labels, excluded: computed 3 | paper 3 | OK
+  items in the agreement statistics: computed 357 | paper 357 | OK
+  alpha, three coders, technology: computed 0.85 | paper 0.85 | OK
+  alpha, four coders, technology: computed 0.73 | paper 0.73 | OK
+  alpha, three coders, employment: computed 0.72 | paper 0.72 | OK
+  alpha, four coders, employment: computed 0.59 | paper 0.59 | OK
+  alpha, three coders, venture: computed 0.85 | paper 0.85 | OK
+  alpha, four coders, venture: computed 0.57 | paper 0.57 | OK
+  alpha, three coders, creative process: computed 0.76 | paper 0.76 | OK
+  alpha, four coders, creative process: computed 0.53 | paper 0.53 | OK
+  alpha, three coders, audience: computed 0.54 | paper 0.54 | OK
+  alpha, four coders, audience: computed 0.51 | paper 0.51 | OK
+8. Signature of the course instruction, from the released rubric and script
+  model identifier in the rubric: computed claude-sonnet-4-6 | paper claude-sonnet-4-6 | OK
+  signature: computed 32a672745485881f | paper 32a672745485881f | OK
+9. Table 5 (the first row, 274 files and 1,162,233 records, is from the harvest and is not in the dataset)
+  records at the scored institutions: computed 1141920 | paper 1141920 | OK
+  distinct courses at the scored institutions: computed 993796 | paper 993796 | OK
+  art-unit records: computed 84254 | paper 84254 | OK
+  distinct art-unit courses: computed 76305 | paper 76305 | OK
+  art-unit records without a description: computed 3303 | paper 3303 | OK
+  distinct described art-unit courses: computed 73652 | paper 73652 | OK
+  distinct art-unit courses at the 231: computed 73558 | paper 73558 | OK
+  distinct described art-unit courses at the 231: computed 72002 | paper 72002 | OK
+  reported institutions with a whole catalog: computed 221 | paper 221 | OK
+  distinct courses at those institutions: computed 929759 | paper 929759 | OK
+10. Table 7, courses labeled at the 231 reported institutions
+  technology: computed 6731 | paper 6731 | OK
+  employment: computed 3016 | paper 3016 | OK
+  venture: computed 357 | paper 357 | OK
+  creative process: computed 199 | paper 199 | OK
+  audience: computed 309 | paper 309 | OK
+11. Table 8: pools, courses sampled, courses both coders marked, and the estimates of missed records
+  pool haiku_self: computed (1172, 70, 0.06, 0, 0, 0, 7, 0) | paper (1172, 70, 0.06, 0, 0, 0, 7, 0) | OK
+  pool haiku_audience: computed (595, 60, 0.101, 1, 1, 7, 0, 10) | paper (595, 60, 0.101, 1, 1, 7, 0, 10) | OK
+  pool haiku_venture: computed (317, 60, 0.189, 1, 11, 31, 0, 2) | paper (317, 60, 0.189, 1, 11, 31, 0, 2) | OK
+  pool haiku_practice: computed (2231, 30, 0.013, 0, 13, 0, 0, 0) | paper (2231, 30, 0.013, 0, 13, 0, 0, 0) | OK
+  pool haiku_technology: computed (5542, 30, 0.005, 6, 3, 0, 0, 0) | paper (5542, 30, 0.005, 6, 3, 0, 0, 0) | OK
+  pool neither: computed (57734, 200, 0.003, 3, 1, 3, 0, 0) | paper (57734, 200, 0.003, 3, 1, 3, 0, 0) | OK
+  records in all pools: computed 67591 | paper 67591 | OK
+  estimated missed records, technology: computed 1990 | paper 1990 | OK
+  estimated missed records, employment: computed 1878 | paper 1878 | OK
+  estimated missed records, venture: computed 1099 | paper 1099 | OK
+  estimated missed records, creative process: computed 117 | paper 117 | OK
+  estimated missed records, audience: computed 110 | paper 110 | OK
+  (the bootstrap intervals of these estimates are in the registered output, results_round2/round2_results.md, and are not recomputed here)
+  kappa between the two coders on the subject category: computed 0.81 | paper 0.81 | OK
+12. Table 9: share of 385 items with the same complete label set (rows that the report tabulates)
+  same label set, B vs replicate 1: computed 96.4 | paper 96.4 | OK
+  same label set, B vs replicate 2: computed 95.8 | paper 95.8 | OK
+  same label set, A vs B: computed 89.6 | paper 89.6 | OK
+  same label set, D vs A: computed 88.8 | paper 88.8 | OK
+  same label set, C vs A: computed 87.3 | paper 87.3 | OK
+  same label set, C vs B: computed 87.0 | paper 87.0 | OK
+  same label set, production vs replicate 1: computed 88.3 | paper 88.3 | OK
+  same label set, A vs production: computed 85.2 | paper 85.2 | OK
+  (the 99.0% for two fresh runs and the 88.8% for the second fixed-order rerun are stated elsewhere in the same report and were typed by hand)
+13. Dataset version 1.2.0: new columns and files
+  institutions meeting both conditions on the released counts (new column): computed 228 | paper 228 | OK
+  the new column equals the two conditions computed in section 5: computed True | paper True | OK
+  institutions at which it differs from ranked: computed ['110097', '110422', '186876', '199111', '217484'] | paper ['110097', '110422', '186876', '199111', '217484'] | OK
+  art-unit records with a credits value: computed 54489 | paper 54489 | OK
+  share of art-unit records with a credits value, per cent: computed 64.7 | paper 64.7 | OK
+  records carrying two credit values: computed 10 | paper 10 | OK
+  art-unit records with a course_id: computed 84216 | paper 84216 | OK
+  art-unit courses with a course_id: computed 76272 | paper 76272 | OK
+  art-unit courses without one: computed 33 | paper 33 | OK
+  course_id values found in the whole-catalog index, all in the art unit: computed True | paper True | OK
+  harvested catalog files in provenance/capture_routes.csv: computed 274 | paper 274 | OK
+  records in the harvested catalog files (first row of Table 5): computed 1162233 | paper 1162233 | OK
+  capture files, platform agent_csv: computed 43 | paper 43 | OK
+  capture files, platform coursedog: computed 27 | paper 27 | OK
+  capture files, platform pdf: computed 10 | paper 10 | OK
+  capture files, platform pages: computed 6 | paper 6 | OK
+  capture files, platform manual: computed 4 | paper 4 | OK
+  agent captures: distinct import files (two files of one university share one): computed 42 | paper 42 | OK
+  agent captures read from an interface, files: computed 10 | paper 10 | OK
+  rows with a recorded robots refusal: computed 9 | paper 9 | OK
+  of them, scored: computed 4 | paper 4 | OK
+  captures noted as partial: computed 3 | paper 3 | OK
+  rows of DATA_DICTIONARY.csv: computed 342 | paper 342 | OK
+14. Missed venture records with the exact interval for the largest pool; recall as registered
+  missed venture records estimated from the other pools: computed 233 | paper 233 | OK
+  missed venture records, exact interval for the largest pool and the others at their estimates: computed (412, 2728) | paper (412, 2728) | OK
+  estimated venture recall at the point estimate, per cent: computed 25 | paper 25 | OK
+  estimated venture recall at the ends of that interval, per cent: computed (12, 46) | paper (12, 46) | OK
+  recall in the registered form, per cent, technology: computed 77 | paper 77 | OK
+  recall in the registered form, per cent, employment: computed 62 | paper 62 | OK
+  recall in the registered form, per cent, venture: computed 25 | paper 25 | OK
+  recall in the registered form, per cent, creative process: computed 63 | paper 63 | OK
+  recall in the registered form, per cent, audience: computed 74 | paper 74 | OK
+  reported whole-catalog institutions without the three partial captures: computed 218 | paper 218 | OK
+  distinct courses at those institutions: computed 922322 | paper 922322 | OK
+
+Every number above matches the paper.
